@@ -1,0 +1,18 @@
+# Local .terraform directories and cache
+**/.terraform/*
+.terraform/
+.terraform.lock.hcl
+
+# .tfstate files (contains sensitive configuration states)
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+
+# Crash log files
+crash.log
+crash.*.log
+
+# Exclude sensitive GCP credentials files
+**/*key.json
+**/*.json
+!**/create.tfvars
